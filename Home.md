@@ -11,6 +11,7 @@ Dá pau no reboot, ver [comentário](https://askubuntu.com/questions/176964/perm
 
 ## Lembrete para criar usuários
 
+1. [useradd](https://askubuntu.com/a/393470/439867), `useradd -m USERNAME`
 1. `usermod -aG sudo username` (importante para gerar pasta home e senha)
 2. `sudo usermod -aG postgres fulano` para usuários da ingestão, independente de serem ou não usuários PostgreSQL pois terão acesso ao `/tmp/pg_io`  de ftp temporário.
 
