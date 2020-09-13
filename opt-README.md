@@ -3,7 +3,7 @@
 Dicas de como estamos mantendo o /opt
 
 ## Permissções
-Rodar com sudor.
+Comandos tipo `chown -R :postgres /opt/gits`..  Rodar com sudor.
 
 ```sh
 sudo su
