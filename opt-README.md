@@ -1,3 +1,6 @@
+LIXO?  parte revisando em https://github.com/AddressForAll/WS/blob/master/src/makefile
+
+------------
 ## /opt/README
 
 Dicas de como estamos mantendo o /opt
