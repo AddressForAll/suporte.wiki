@@ -1,5 +1,7 @@
 Welcome to the suporte wiki!
 
+* installado com `pip3` o tabulator https://github.com/frictionlessdata/tabulator-py#running-on-cli 
+
 ## UBUNTU 20 LTS
 basta conferir, depois do reboot, `curl -I 127.0.0.1` qual o server. A instalação default do UBUNTU está com bug, tem Apache não-solicitado. Requer remoção integral do Apache2, ver https://askubuntu.com/a/387793/439867
 
