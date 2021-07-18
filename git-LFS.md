@@ -3,4 +3,4 @@ conforme https://packagecloud.io/github/git-lfs/install
 
 Depois restante das instruções conforme https://git-lfs.github.com/
 
-`git lfs install`
+`git lfs install` (resulta em "Git LFS initialized").
