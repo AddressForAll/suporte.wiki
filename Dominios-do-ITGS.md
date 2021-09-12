@@ -1,6 +1,31 @@
-## Comandos certbot
+# Comandos certbot
+
+Referencia: https://certbot.eff.org/lets-encrypt/ubuntufocal-nginx
+
+## Instalação
 ```sh
-carlos aqui
+sudo snap install --classic certbot
+sudo ln -s /snap/bin/certbot /usr/bin/certbot
+```
+## Teste do dominio
+```
+dig dominio
+```
+Verifique se o dominio existe e se está apontando para o servidor correto ( 165.227.5.135 )
+## Utilização manual
+```sh
+certbot certonly
+Selectionar opção 1 - 1: Nginx Web Server plugin (nginx)
+colocar os domínios separados por espaço
+Irá criar a pasta e arquivos para o certificado no modelo /etc/letsencrypt/live/dominio/.
+```
+## Nginx
+Usar esse template para os certificados dentro do tag server no nginx
+```
+    listen              443 ssl;
+    ssl_certificate     /etc/letsencrypt/live/dominio/cert.pem;
+    ssl_certificate_key /etc/letsencrypt/live/dominio/privkey.pem;
+
 ```
 
 ------
