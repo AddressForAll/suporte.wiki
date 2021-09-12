@@ -1,7 +1,14 @@
+## Comandos certbot
+```sh
+carlos aqui
+```
+
+------
+
 Geração de acesso https para dominios
 
 
-sem domínio
+### sem domínio
 docs.digital-guard.org 
 
 
@@ -17,7 +24,8 @@ itgs.org.br https OK
 
 preserv.addressforall.org https OK
 
-Em outro servidor
+## Em outro servidor
+
 hacka.c-qr.org.         1800    IN      A       91.195.240.87
 
 
