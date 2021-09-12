@@ -27,6 +27,49 @@ Usar esse template para os certificados dentro do tag server no nginx
     ssl_certificate_key /etc/letsencrypt/live/dominio/privkey.pem;
 
 ```
+## Exemplo de addressforall.org addressforall.com www.addressforall.org
+
+```
+certbot certonly
+Saving debug log to /var/log/letsencrypt/letsencrypt.log
+
+How would you like to authenticate with the ACME CA?
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+1: Nginx Web Server plugin (nginx)
+2: Spin up a temporary webserver (standalone)
+3: Place files in webroot directory (webroot)
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+Select the appropriate number [1-3] then [enter] (press 'c' to cancel): 1
+Please enter the domain name(s) you would like on your certificate (comma and/or
+space separated) (Enter 'c' to cancel): addressforall.org addressforall.com www.addressforall.org
+
+Successfully received certificate.
+Certificate is saved at: /etc/letsencrypt/live/addressforall.org/fullchain.pem
+Key is saved at:         /etc/letsencrypt/live/addressforall.org/privkey.pem
+This certificate expires on 2021-12-11.
+These files will be updated when the certificate renews.
+Certbot has set up a scheduled task to automatically renew this certificate in the background.
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+If you like Certbot, please consider supporting our work by:
+ * Donating to ISRG / Let's Encrypt:   https://letsencrypt.org/donate
+ * Donating to EFF:                    https://eff.org/donate-le
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+```
+## Nginx addressforall.org addressforall.com www.addressforall.org
+
+```
+server {
+     listen              443 ssl;
+     ssl_certificate     /etc/letsencrypt/live/addressforall.org/cert.pem;
+     ssl_certificate_key /etc/letsencrypt/live/addressforall.org/privkey.pem;
+     server_name addressforall.org addressforall.com www.addressforall.org;
+
+```
+
+
+
 
 ------
 
