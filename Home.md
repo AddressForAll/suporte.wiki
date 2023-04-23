@@ -1,1 +1,1 @@
-(transferido)
+(transferido para https://wiki.addressforall.org/doc/Documenta%C3%A7%C3%A3o_do_Suporte)
